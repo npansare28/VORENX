@@ -1,0 +1,55 @@
+.contact-banner-section {
+  width: 100%;
+  padding: 26px 66px 32px;
+}
+
+.contact-banner {
+  width: 100%;
+  min-height: 96px;
+  padding: 20px 30px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.contact-banner__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.contact-banner__heading {
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--text-primary);
+}
+
+.contact-banner__subtext {
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 900px) {
+  .contact-banner-section {
+    padding: 24px 28px 32px;
+  }
+}
+
+@media (max-width: 767px) {
+  .contact-banner-section {
+    padding: 20px;
+  }
+
+  .contact-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px 20px;
+  }
+}

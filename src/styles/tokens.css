@@ -1,0 +1,36 @@
+:root {
+  /* Colors from Figma Vorénx Studio */
+  --bg-canvas: #020304;
+  --bg-surface: #030914;
+  --bg-nav-active: #021c4b;
+
+  --accent-blue: #168dff;
+  --accent-gold: #f7b957;
+
+  --border-subtle: #121214;
+  --border-card: #203858;
+  --border-strong: #335b89;
+
+  --text-primary: #d1d4dd;
+  --text-secondary: #a5a8b0;
+  --text-dark: #020304;
+
+  --error-text: #ff7b7b;
+  --error-border: #e05a5a;
+
+  /* Glows */
+  --glow-cta-inset: inset 3px 0px 10px 0px rgba(22, 141, 255, 0.24);
+  --glow-card-blue: inset 0px 1px 18px 0px rgba(22, 141, 255, 0.18);
+  --glow-card-gold: inset 0px 1px 18px 0px rgba(247, 185, 87, 0.18);
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Layout */
+  --container-width: 941px;
+  --header-height: 84px;
+
+  /* Prototype transitions */
+  --transition-dissolve: 0.2s cubic-bezier(0, 0, 0.2, 1);
+  --transition-scroll: 0.35s cubic-bezier(0, 0, 0.2, 1);
+}
